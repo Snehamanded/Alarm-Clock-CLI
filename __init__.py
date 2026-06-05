@@ -1,0 +1,1 @@
+"""CLI alarm clock package."""
